@@ -72,16 +72,22 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Lovable App" },
-      { name: "description", content: "Lovable Generated Project" },
-      { name: "author", content: "Lovable" },
-      { property: "og:title", content: "Lovable App" },
-      { property: "og:description", content: "Lovable Generated Project" },
+      { title: "Silhouettes by Simii — Bespoke South Asian Fashion · Brampton, ON" },
+      { name: "description", content: "Luxury custom sherwani, lehenga, suits & bridal wear, made to measure in Brampton. English · Hindi · Punjabi." },
+      { name: "author", content: "Silhouettes by Simii" },
+      { property: "og:title", content: "Silhouettes by Simii — Bespoke South Asian Fashion" },
+      { property: "og:description", content: "Tailored elegance, uniquely you. Custom South Asian couture in Brampton, Ontario." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
       { name: "twitter:site", content: "@Lovable" },
     ],
     links: [
+      { rel: "preconnect", href: "https://fonts.googleapis.com" },
+      { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
+      {
+        rel: "stylesheet",
+        href: "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,600;1,700&family=DM+Sans:wght@300;400;500;600&family=Playfair+Display:ital,wght@1,400;1,500&display=swap",
+      },
       {
         rel: "stylesheet",
         href: appCss,
