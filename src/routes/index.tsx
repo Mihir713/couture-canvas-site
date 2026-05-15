@@ -1,6 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { motion, useInView, AnimatePresence } from "motion/react";
-import { useEffect, useRef, useState } from "react";
+import { motion, AnimatePresence } from "motion/react";
+import { useEffect, useState } from "react";
 import {
   Instagram, ArrowRight, MapPin, Phone, Languages, Star,
   Scissors, Crown, Heart, ChevronLeft, ChevronRight,
